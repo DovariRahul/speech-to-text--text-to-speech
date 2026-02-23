@@ -1,0 +1,10 @@
+fastapi==0.109.2
+uvicorn[standard]==0.27.1
+python-multipart==0.0.9
+openai-whisper==20231117
+gtts==2.5.1
+librosa==0.10.1
+soundfile==0.12.1
+numpy==1.26.4
+torch>=2.0.0
+tqdm>=4.65.0
